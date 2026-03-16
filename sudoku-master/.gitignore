@@ -1,0 +1,7 @@
+# CMake
+build
+bin
+# IDE
+.vscode/settings.json
+# clang
+.cache
